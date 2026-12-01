@@ -1,20 +1,12 @@
 import tkinter as tk
-import sys
 import time
 
 from server import Server
 from guistatus import Status
 from flds import temps as TempFlds
 from flds import relays as RelayFlds
-from flds import flds
-
-
-#  sys.path.append('/home/rho/Python/arduino/havsmolf/disp/')
-sys.path.append('../disp/')
-#  sys.path.insert(0, '/home/rho/Python/arduino/havsmolf/disp/')
-import guiflds as gf
-from guijsontable import Table
-from gui import BORDER_COLOR, BORDER_WIDTH
+from disp.guijsontable import Table
+from disp.gui import BORDER_COLOR, BORDER_WIDTH
 
 
 class GuiServer:
