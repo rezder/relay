@@ -1,10 +1,10 @@
 import threading
 import asyncio as ass
 
-from msgboard import MsgBoard
-from config import Config
-from conn import Conn
-import constate
+from relay.msgboard import MsgBoard
+from relay.config import Config
+from relay.conn import Conn
+from relay import constate
 
 
 class Server:

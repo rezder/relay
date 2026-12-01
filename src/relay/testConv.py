@@ -1,5 +1,5 @@
 
-from conn import convData
+from relay.conn import convData
 
 
 def main():

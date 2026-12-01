@@ -1,7 +1,7 @@
 import threading
 import time
 
-import constate
+from relay import constate
 
 
 class MsgBoard:

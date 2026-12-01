@@ -1,8 +1,8 @@
 import asyncio as ass
 import bleak
 
-from msgboard import MsgBoard
-import constate
+from relay.msgboard import MsgBoard
+from relay import constate
 
 
 def convData(data: list[bool]) -> bytearray:

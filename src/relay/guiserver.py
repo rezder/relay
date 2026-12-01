@@ -1,10 +1,10 @@
 import tkinter as tk
 import time
 
-from server import Server
-from guistatus import Status
-from flds import temps as TempFlds
-from flds import relays as RelayFlds
+from relay.server import Server
+from relay.guistatus import Status
+from relay.flds import temps as TempFlds
+from relay.flds import relays as RelayFlds
 from disp.guijsontable import Table
 from disp.gui import BORDER_COLOR, BORDER_WIDTH
 
