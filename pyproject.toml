@@ -3,9 +3,6 @@ name = "relay"
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
-authors = [
-    { name = "Rene", email = "mlln@4email.net" }
-]
 requires-python = ">=3.14"
 dependencies = [
     "bleak>=3.1.0",
