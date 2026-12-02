@@ -2,32 +2,32 @@
   "temps": {
     "1": {
       "pin": 5,
-      "name": "No 1",
+      "name": "Battery",
       "temptype": "ds18b20"
     },
     "2": {
       "pin": 5,
-      "name": "No 2",
+      "name": "Charger",
       "temptype": "ds18b20"
     },
     "3": {
       "pin": 5,
-      "name": "No 3",
+      "name": "Engine",
       "temptype": "ds18b20"
     },
     "4": {
       "pin": 6,
-      "name": "No 4",
+      "name": "Computer",
       "temptype": "ds18b20"
     },
     "5": {
       "pin": 6,
-      "name": "No 5",
+      "name": "Outside",
       "temptype": "ds18b20"
     },
     "6": {
       "pin": 7,
-      "name": "No 6",
+      "name": "Water",
       "temptype": "resistor 8016"
     }
   },
