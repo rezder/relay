@@ -99,6 +99,15 @@ class Config:
 
     def load(fileName) -> dict:
         if not os.path.isfile(fileName):
+            path = os.path.dirname(fileName)
+            try:
+                print("Making the app directory: {}".format(path))
+                os.makedirs(path)
+            except OSError as err:
+                print("Making directory: {} failed".format(path))
+                print("Maybe other app is using the name")
+                print("remove the dir or copy a server file here")
+                raise err
             conf = Config.default()
             with open(fileName, "w") as f:
                 f.write(json.dumps(conf, indent=2))
@@ -111,7 +120,7 @@ class Config:
             f.write(json.dumps(self.conf, indent=2))
 
     def __init__(self, isDefault=False):
-        self.fileName = "./data/relayserver.json"
+        self.fileName = os.path.expanduser("~/.config/relay/relayserver.json")
         if isDefault:
             self.conf = Config.default()
         else:
