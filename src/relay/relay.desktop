@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Relay
+Exec=/home/rho/Python/arduino/uv/havsmolf/relay/.venv/bin/relay
+Icon=/home/rho/Python/arduino/uv/havsmolf/relay/src/relay/switchbox.svg
+StartupNotify=false
+Terminal=false
+Type=Application
+Categories=Utility;Monitor;X-Sail
+StartupWMClass=Relay

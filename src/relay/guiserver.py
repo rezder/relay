@@ -14,7 +14,7 @@ class GuiServer:
     The gui of the relay server.
     """
     def __init__(self):
-        self.window = tk.Tk()
+        self.window = tk.Tk(className="Relay")
         self.window.title("Relay Server")
         self.server = Server()
         self.server.start()
@@ -96,7 +96,6 @@ class GuiServer:
 
     def start(self):
         self.window.after(1000, self.statusLoop())
-
         self.window.mainloop()
 
     def statusLoop(self):
@@ -111,4 +110,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
